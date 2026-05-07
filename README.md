@@ -1,20 +1,22 @@
 # ✍️ Мій блог
 
-Простий блог з CRUD-функціоналом на Ruby on Rails.
+Простий блог з повним CRUD-функціоналом на Ruby on Rails.
 
 ## Технології
 - Ruby on Rails 8.1
-- Vanilla JavaScript
-- localStorage для збереження постів
+- SQLite база даних
+- Vanilla CSS
 
 ## Як запустити
 1. `bundle install`
-2. `rails server`
-3. Відкрий http://localhost:3000
+2. `rails db:migrate`
+3. `rails server`
+4. Відкрий http://localhost:3000
 
 ## Функціонал
 - Створення, редагування, видалення постів
+- Перегляд окремого посту
 - Фільтрація за категоріями
 - Пошук по заголовку та тексту
 - Теги
-- Дизайн згенеровано за допомогою Gemini AI та v0.dev
+- Дизайн згенеровано за допомогою Gemini AI
